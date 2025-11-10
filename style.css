@@ -1,0 +1,433 @@
+/* General Body & Font Styles */
+body {
+    font-family: "lulo-one", sans-serif;
+    font-size: 18px;
+    margin: 0;
+    background-color: #f4f1eb; /* Current cream color */
+    color: #4a4a4a;
+    line-height: 1.7;
+}
+h1, h2, h3, h4 {
+    font-family: "flegrei", serif; /* Your new heading font */
+}
+
+/* --- Header & Navigation Bar --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3b2f2f; /* Deep brown header background */
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.nav-logo-image img {
+    height: 95px;
+    width: auto;
+    vertical-align: middle;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.nav-link {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    padding-bottom: 5px;
+    font-family: "flegrei", sans-serif; /* Consistent font for nav links */
+    font-size: 18px; /* Increased size for readability */
+    position: relative;
+}
+
+.nav-link:hover {
+    color: #c8a47e;
+}
+
+/* Special button style for "Order Online" */
+.order-button {
+    background-color: #e67e22;
+    padding: 0.7rem 1.5rem;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.order-button:hover {
+    background-color: #d1701e;
+    color: #fff;
+}
+
+/* --- Main Content --- */
+main {
+    padding: 2rem;
+}
+
+/* --- Hero Section (Home Page) --- */
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('images/ollama-background.jpg');
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #f4f1eb;
+    border-radius: 0;
+    margin-bottom: 2rem;
+    padding: 2rem;
+}
+
+.hero h1 {
+    font-size: 4rem; /* Larger heading */
+    color: #fff;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-top: 0.5rem;
+    font-weight: 400;
+    color: #fff;
+}
+
+/* --- General Content Section Styles --- */
+.content-section {
+    background-color: #f4f1eb; /* Changed from white to cream */
+    padding: 2.5rem;
+    border-radius: 0;
+    box-shadow: none; /* Slightly enhanced shadow */
+    margin-top: 2rem;
+}
+
+/* --- Menu Page Styles --- */
+.menu-page h3 {
+    border-bottom: 2px solid #e0ddd7;
+    padding-bottom: 0.5rem;
+    margin-top: 2rem;
+}
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 0.5rem;
+}
+.price {
+    font-family: 'Montserrat', sans-serif; /* Use a simple font for price */
+    color: #6f4e37;
+    font-weight: bold;
+}
+
+/* --- Merchandise Page Styles --- */
+.merch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+.merch-item {
+    text-align: center;
+}
+.merch-item img {
+    max-width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    background-color: #3b2f2f;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif; /* Simple font for footer */
+}
+
+/* --- Award Reel Styles --- */
+.award-reel-container {
+    width: 100%;
+    background-color: #3b2f2f; /* Dark background to match header */
+    color: #fff;
+    padding: 1.5rem 0;
+    overflow: hidden;
+    white-space: nowrap;
+    margin-top: 2rem;
+}
+.award-reel {
+    display: inline-block;
+    animation: scroll 30s linear infinite;
+}
+.award-item {
+    display: inline-block;
+    font-family: "lulo-one", sans-serif;
+    font-size: 1.2rem;
+    padding: 0 2rem;
+    position: relative;
+}
+.award-item:not(:last-child)::after {
+    content: '•';
+    color: #c8a47e;
+    position: absolute;
+    right: -5px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+.award-reel-container:hover .award-reel {
+    animation-play-state: paused;
+}
+
+/* --- Desktop Dropdown & Logos (Vertical Layout) --- */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #3b2f2f;
+    margin-top: 10px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 100;
+}
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+.logo-only-dropdown {
+    min-width: 150px;
+    padding: 0.5rem 0;
+}
+.logo-only-dropdown li a {
+    display: block;
+    padding: 0.75rem 1.5rem;
+    transition: background-color 0.2s ease-in-out;
+}
+.logo-only-dropdown li a:hover {
+    background-color: #8a6b52;
+}
+.dropdown-logo {
+    max-height: 24px;
+    max-width: 60px;
+    vertical-align: middle;
+}
+.doordash-logo {
+    max-height: 22px;
+}
+.square-logo {
+    max-height: 26px;
+}
+
+/* --- Left & Right Border Patterns --- */
+body::before,
+body::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    height: 100%;
+    width: 120px;
+    background-repeat: repeat-y;
+    background-size: 100% auto;
+    z-index: -1;
+    opacity: 0.5; /* Transparency for the borders */
+}
+body::before {
+    left: 0;
+    background-image: url('images/left-borderpattern.png');
+}
+body::after {
+    right: 0;
+    background-image: url('images/right-borderpattern.png');
+}
+
+/* --- Main Content Centering --- */
+.navbar, main, footer, .award-reel-container {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+/* --- Social Media Icons --- */
+.social-links {
+    margin-top: 1.5rem; /* Adds space above the icons */
+    text-align: center; /* This will center the icons */
+}
+
+.social-icon {
+    height: 35px; /* Adjust the size of the icons here */
+    width: auto;
+    margin: 0 0.75rem; /* Adds space between the icons */
+    transition: transform 0.2s ease-in-out; /* Smooth transition for hover */
+}
+
+.social-icon:hover {
+    transform: scale(1.1); /* Adds a slight zoom effect on hover */
+}
+/* --- Section Header Layout --- */
+.section-header {
+    display: flex; /* Activates Flexbox */
+    justify-content: space-between; /* Pushes items to opposite ends */
+    align-items: center; /* Vertically aligns items in the middle */
+    margin-bottom: 1.5rem; /* Adds space below the header line */
+}
+
+.section-header .visit-us-logo {
+    height: 80px; /* Adjust size of the logo as needed */
+    width: auto;
+}
+
+/* --- Mobile Menu (Hamburger) --- */
+.hamburger { display: none; cursor: pointer; }
+.bar { display: block; width: 25px; height: 3px; margin: 5px auto; background-color: #fff; transition: all 0.3s ease-in-out; }
+
+/* === MOBILE STYLES (768px and smaller) === */
+@media(max-width: 768px) {
+    .hamburger { display: block; }
+    .hamburger.active .bar:nth-child(2) { opacity: 0; }
+    .hamburger.active .bar:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+    .hamburger.active .bar:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+    .nav-menu { 
+        position: fixed; 
+        left: -100%; 
+        top: 127px; /* Adjust this to match your logo height */
+        flex-direction: column; 
+        background-color: #3b2f2f; 
+        width: 100%; 
+        text-align: center; 
+        transition: 0.3s; 
+        gap: 0; 
+    }
+    .nav-menu.active { left: 0; }
+    .nav-item { padding: 1rem 0; width: 100%; }
+    .hero h1 { font-size: 3rem; }
+    .hero p { font-size: 1.25rem; }
+
+    /* --- Mobile Dropdown Styles --- */
+    .dropdown {
+        width: 100%; /* Make the list item full-width */
+    }
+
+    .order-button {
+        width: 100%; /* Make the "Order Online" button full-width */
+    }
+
+    /* This hides the desktop dropdown on mobile */
+    .dropdown .dropdown-menu {
+        display: none !important;
+    }
+    
+    /* This creates the new mobile dropdown */
+    .dropdown-menu {
+        position: static; 
+        width: 100%;
+        box-shadow: none;
+        border-radius: 0;
+        margin-top: 0;
+        background-color: #5a3f2b; /* A slightly lighter, nested color */
+    }
+
+    /* This shows the mobile menu when the .active class is added by JavaScript */
+    .dropdown.active .dropdown-menu {
+        display: block !important;
+    }
+
+    .logo-only-dropdown {
+        min-width: 100%;
+        padding: 0;
+        gap: 0;
+    }
+
+    .logo-only-dropdown li a {
+        padding: 0.75rem 1.5rem;
+        text-align: center; /* Center the logos */
+        border-bottom: 1px solid #6f4e37; /* Add separators */
+    }
+
+    .logo-only-dropdown li:last-child a {
+        border-bottom: none; /* Remove last separator */
+    }
+    
+    /* Hide side borders on mobile */
+    body::before,
+    body::after {
+        display: none;
+    }
+    
+    /* Remove content centering on mobile */
+    .navbar, main, footer, .award-reel-container {
+        max-width: none;
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+/* --- Community Partners Grid --- */
+.partner-grid {
+    display: flex;
+    flex-wrap: wrap; /* Allows logos to wrap to the next line on small screens */
+    justify-content: center; /* This centers the logos */
+    gap: 1.5rem; /* Reduced the space between logos */
+    align-items: center;
+}
+
+.partner-logo img {
+    max-width: 75px;
+    width: 100%;
+    height: auto;
+    /* margin: 0 auto; (Removed) */
+    filter: grayscale(100%); 
+    opacity: 0.7; 
+    transition: all 0.3s ease-in-out;
+}
+
+/* This is the hover effect */
+.partner-logo:hover img {
+    filter: grayscale(0%);
+    opacity: 1;
+    transform: scale(1.05);
+}
+/* --- Modern Nav Link Hover --- */
+.nav-link {
+    position: relative; /* Required for the pseudo-element */
+}
+
+/* Create the underline, but hide it by default */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0; /* Start with no width */
+    height: 2px;
+    bottom: -5px; /* Position it 5px below the text */
+    left: 0;
+    background-color: #c8a47e; /* Your existing hover color */
+    transition: width 0.3s ease-in-out; /* Animate the width */
+}
+
+/* On hover, make the underline 100% width */
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* We don't want the button to have this effect */
+.order-button::after {
+    display: none;
+}
